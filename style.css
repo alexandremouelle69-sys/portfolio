@@ -1,0 +1,128 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+header {
+    background: linear-gradient(90deg,#1e3c72,#2a5298);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 2);
+}
+header h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+header nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+header nav a:hover{
+    color: #ffcc00;
+}
+section{
+    max-width: 900px;
+    background: white;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 1);
+    animation: fadeInUp 1s ease;
+}
+section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e3c72;
+    font-size: 2rem;
+    border-bottom:3px solid #2a5298 ;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.photo{
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #2a5298;
+    margin: 20px auto;
+    transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.photo:hover{
+    transform: scale(1.05);
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 2);
+}
+ul{
+    list-style: none;
+    padding: 0;
+}
+ul li{
+    background: #eef2f7;
+    margin: 10px 0;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background  0.3s ease;
+}
+uk li :hover{
+    background: #dce7f5;
+}
+#skills .skills-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 20px;
+}
+.skill-card{
+    background: linear-gradient(135deg,#2a5298,#1e3c72);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    transition: transform 0.3 ease , box-shadow 0.3s ease;
+}
+.skill-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 3);
+}
+#contact a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration:none;
+    background: #ffcc00;
+    color: #1e3c72;
+    transition: background 0.3s ease ,transform 0.3s ease;
+}
+#contact a :hover{
+    background:#e6b800;
+    transform:scale(1.05);
+}
+@keyframes fadeInUp {
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
